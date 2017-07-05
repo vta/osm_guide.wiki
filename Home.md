@@ -1,2 +1,4 @@
 ![](https://github.com/vta/osm_guide/blob/master/home_slide.png)
 ## Welcome to the VTA Pedestrian Network wiki!
+
+The main objective of this project is to devise an extensive pedestrian network in Open Street Map that is accessible to the global community. 
