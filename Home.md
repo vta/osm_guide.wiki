@@ -1,1 +1,1 @@
-Welcome to the osm_guide wiki!
+##Welcome to the VTA Pedestrian Network wiki!
