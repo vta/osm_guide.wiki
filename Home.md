@@ -1,4 +1,7 @@
 ![](https://github.com/vta/osm_guide/blob/master/home_slide.png)
 ## Welcome to the VTA Pedestrian Network wiki!
 
-The main objective of this project is to devise an extensive pedestrian network in Open Street Map that is accessible to the global community. 
+The main objective of this project is to devise an extensive pedestrian network in Open Street Map that is accessible to the global community. With that, the goals are to complete the appropriate tags for the sidewalk features 
+and extract the OSM sidewalk data to create a GIS network in ESRI’S Network Analyst Extension.
+
+
