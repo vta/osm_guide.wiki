@@ -6,5 +6,6 @@ The main objective of this project is to build an extensive pedestrian network i
 
 | Overview             | Getting Started    | Tagging     | Network Analyst | Links          |
 |----------------------|--------------------|-------------|-----------------|----------------|
+|                      |                    |             |                 |                |
 | Goals of the project | How to edit in OSM | Methodology | How-to          | External Links |
 |                      |                    |             |                 |                |
