@@ -4,3 +4,7 @@
 
 The main objective of this project is to build an extensive pedestrian network in Open Street Map that is accessible to the global community using the VTA Trip Planner. The goals are to complete the appropriate tags for the sidewalk features and then extract the OSM sidewalk data to create a GIS network in ESRI’S Network Analyst Extension.
 
+| Overview             | Getting Started    | Tagging     | Network Analyst | Links          |
+|----------------------|--------------------|-------------|-----------------|----------------|
+| Goals of the project | How to edit in OSM | Methodology | How-to          | External Links |
+|                      |                    |             |                 |                |
