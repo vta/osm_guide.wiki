@@ -1,7 +1,7 @@
 
 #### [Google Maps](https://www.google.com/maps) ####
 #### [Near Maps](https://go.nearmap.com/) ####
-#### Member Agency Sidewalk Data ####
+#### Agency Sidewalk Data ####
 ****************************************************************************************************************************
 
 ## Getting Started ##
