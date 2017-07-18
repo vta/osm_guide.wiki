@@ -1,9 +1,8 @@
 
-**************************************************************************************************************************
 #### [Google Maps](https://www.google.com/maps) ####
 #### [Near Maps](https://go.nearmap.com/) ####
 #### Member Agency Sidewalk Data ####
-
+****************************************************************************************************************************
 
 ## Getting Started ##
 After creating/logging into OSM account, you will need to edit:
