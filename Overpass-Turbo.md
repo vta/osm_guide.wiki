@@ -9,6 +9,8 @@ The queries that were used in this project:
 - **_sidewalk=both_**
 - **_sidewalk=none_**
 
+-Click "build and run query"
+
 ![](https://github.com/vta/osm_guide/blob/master/query1..JPG)
 
  ## **_Query Results_** ##
