@@ -17,3 +17,4 @@ After creating/logging into OSM account, you will need to edit:
 
 ![](https://github.com/vta/osm_guide/blob/master/right.JPG)
 
+![](https://github.com/vta/osm_guide/blob/master/key_value.JPG)
