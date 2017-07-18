@@ -11,4 +11,6 @@ After creating/logging into OSM account, you will need to edit:
 ## Tagging ##
 ![](https://github.com/vta/osm_guide/blob/master/tagging_methodology.jpg)
 
+![](https://github.com/vta/osm_guide/blob/master/both.JPG)
+
 
