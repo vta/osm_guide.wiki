@@ -9,6 +9,9 @@ After creating/logging into OSM account, you will need to edit:
 ![](https://github.com/vta/osm_guide/blob/master/sign%20in.JPG)
 
 ## Tagging ##
+
+#### [Map Features](http://wiki.openstreetmap.org/wiki/Map_Features) ####
+
 ![](https://github.com/vta/osm_guide/blob/master/tagging_methodology.jpg)
 
 ![](https://github.com/vta/osm_guide/blob/master/both.JPG)
