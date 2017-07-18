@@ -26,4 +26,6 @@ The queries that were used in this project:
 
 ![](https://github.com/vta/osm_guide/blob/master/kmltolayer.JPG)
 
+-Here is an example with the Overpass KML layer and the agency sidewalk data. *Notice how the KML fits nicely into the sidewalk layer.*
+
 ![](https://github.com/vta/osm_guide/blob/master/mapofKML.JPG)
