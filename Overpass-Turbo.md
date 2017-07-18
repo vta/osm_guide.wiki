@@ -15,5 +15,7 @@ The queries that were used in this project:
 
 ![](https://github.com/vta/osm_guide/blob/master/query_results.JPG)
 
+## **_Using Overpass in ArcGIS_** ##
+-Export as KML:
 
-![](https://github.com/vta/osm_guide/blob/master/export1.JPG)
+![](https://github.com/vta/osm_guide/blob/master/export2.jpg)
