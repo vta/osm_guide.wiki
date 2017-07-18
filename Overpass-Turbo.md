@@ -21,3 +21,7 @@ The queries that were used in this project:
 -Export as KML:
 
 ![](https://github.com/vta/osm_guide/blob/master/export2.jpg)
+
+-In ArcMap, open toolbox and select KML Conversion Tool:
+
+![](https://github.com/vta/osm_guide/blob/master/kmltolayer.JPG)
