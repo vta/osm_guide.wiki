@@ -1,4 +1,4 @@
-### :globe_with_meridians: [Overpass Turbo](http://overpass-turbo.eu/) is a website used to query and display data from OSM. It can be used to track progress of edits made in OSM. :globe_with_meridians: ###
+### :globe_with_meridians: [Overpass Turbo](http://overpass-turbo.eu/) is a website used to query and display data from OSM. It can be used to track progress of edits made in Open Street Map. :globe_with_meridians: ###
 **********************************************************************************************************************
 
 The queries that were used in this project:
