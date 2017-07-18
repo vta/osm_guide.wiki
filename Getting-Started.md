@@ -1,7 +1,6 @@
 
 **************************************************************************************************************************
-### A mixture of resources were used as visual aids for the project: ###
-#### [Google Maps](https://www.google.com/maps) ####
+### Google Maps ###
 #### [Near Maps](https://www.google.com/maps) ####
 #### Member Agency Sidewalk Data ####
 
