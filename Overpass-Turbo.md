@@ -25,3 +25,5 @@ The queries that were used in this project:
 -In ArcMap, open toolbox and select KML Conversion Tool:
 
 ![](https://github.com/vta/osm_guide/blob/master/kmltolayer.JPG)
+
+![](https://github.com/vta/osm_guide/blob/master/mapofKML.JPG)
