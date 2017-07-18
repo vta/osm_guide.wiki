@@ -9,11 +9,11 @@ The queries that were used in this project:
 - **_sidewalk=both_**
 - **_sidewalk=none_**
 
-![](https://github.com/vta/osm_guide/blob/master/query1..JPG)![]
+![](https://github.com/vta/osm_guide/blob/master/query1..JPG)
 
  ## **_Query Results_** ##
 
-![](https://github.com/vta/osm_guide/blob/master/query_results.JPG)![]
+![](https://github.com/vta/osm_guide/blob/master/query_results.JPG)
 
 
 ![](https://github.com/vta/osm_guide/blob/master/export1.JPG)
