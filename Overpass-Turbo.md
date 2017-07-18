@@ -1,4 +1,4 @@
-## :eight_spoked_asterisk:[Overpass Turbo](http://overpass-turbo.eu/) is a website used to query and display data from OSM. You can view the wiki page [here.](http://wiki.openstreetmap.org/wiki/Overpass_turbo) :eight_spoked_asterisk: ##
+#### :globe_with_meridians:[Overpass Turbo](http://overpass-turbo.eu/) is a website used to query and display data from OSM. You can view the wiki page [here.](http://wiki.openstreetmap.org/wiki/Overpass_turbo) :globe_with_meridians: ####
 **********************************************************************************************************************
 
 The queries that were used in this project:
