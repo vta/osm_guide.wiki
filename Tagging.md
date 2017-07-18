@@ -5,7 +5,9 @@
 #### Member Agency Sidewalk Data ####
 
 ***************************************************************************************************************************
-**After creating/logging into OSM account, you will need to edit:** 
+
+## Getting Started ##
+After creating/logging into OSM account, you will need to edit:
 ![](https://github.com/vta/osm_guide/blob/master/sign%20in.JPG)
 
 ## Tagging ##
